@@ -1,0 +1,3 @@
+([('NetworkMonitoringTool',
+   '/Users/krishnasinghchhetri/Desktop/3rd_sem_course/programming/dist/NetworkMonitoringTool',
+   'EXECUTABLE')],)
